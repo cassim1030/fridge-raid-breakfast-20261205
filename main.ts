@@ -1,4 +1,6 @@
 // Fridge Raid Breakfast: The $5 Student Recipe Contest — make.fun program/v1 entry.
+// Competition: u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6 — entries close 2026-12-05 22:00 Taipei.
+// Entry: a single line of 128 characters, inside the 1–1000 gate.
 //
 // Writes the answer text to $MAKEFUN_OUTPUT_DIR/entry.txt (the grader
 // mounts that as /output; locally run MAKEFUN_OUTPUT_DIR=out node main.ts).
